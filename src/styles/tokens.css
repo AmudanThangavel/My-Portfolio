@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Design Tokens — Swiss Industrial Minimalism (Adaptive Dark / Light)
+   Palette: Deep Obsidian Slate / Warm Architectural Paper + Signal Orange
+   Typography: Archivo (Display) + Space Grotesk (Body) + JetBrains Mono (Meta)
+   ========================================================================== */
+
+:root {
+  /* Fonts */
+  --font-display: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.85rem);
+  --text-2xl: clamp(1.9rem, 1.45rem + 2vw, 3.1rem);
+  --text-hero: clamp(2.85rem, 1.8rem + 5.2vw, 6.2rem);
+
+  /* Spacing Scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3.5rem;
+  --space-9: 5rem;
+  --space-10: 6.5rem;
+  --space-section: clamp(4.75rem, 8vw, 8.5rem);
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --nav-height: 72px;
+
+  /* Radii — Architectural Sharp-Soft */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+  --dur-slow: 600ms;
+
+  /* Z-index Layers */
+  --z-canvas: 0;
+  --z-scrim: 1;
+  --z-content: 10;
+  --z-nav: 50;
+  --z-drawer: 60;
+  --z-skip: 100;
+}
+
+/* Dark Theme (Default — Deep Obsidian Slate, never pure #000) */
+:root,
+[data-theme='dark'] {
+  --bg: #0A0D12;
+  --bg-rgb: 10, 13, 18;
+  --surface: #11161F;
+  --surface-elevated: #171D28;
+  --surface-translucent: rgba(13, 17, 24, 0.72);
+  --surface-card: rgba(17, 22, 31, 0.68);
+  --ink: #F2F4F7;
+  --ink-secondary: #D1D7E0;
+  --ink-muted: #A3AEBD;
+  --border: rgba(242, 244, 247, 0.11);
+  --border-strong: rgba(242, 244, 247, 0.22);
+  --accent: #F97316;
+  --accent-hover: #FB923C;
+  --accent-ink: #0A0D12;
+  --accent-soft: rgba(249, 115, 22, 0.13);
+  --scrim-hero: radial-gradient(
+    ellipse 76% 68% at 24% 48%,
+    rgba(10, 13, 18, 0.82) 0%,
+    rgba(10, 13, 18, 0.42) 55%,
+    rgba(10, 13, 18, 0.04) 100%
+  );
+  --shadow-card: 0 20px 50px -24px rgba(5, 8, 14, 0.85);
+  --shadow-button: 0 10px 28px -10px rgba(249, 115, 22, 0.45);
+  color-scheme: dark;
+}
+
+/* Light Theme (Architectural Paper / Slate) */
+[data-theme='light'] {
+  --bg: #F4F5F7;
+  --bg-rgb: 244, 245, 247;
+  --surface: #FFFFFF;
+  --surface-elevated: #EBEEF2;
+  --surface-translucent: rgba(244, 245, 247, 0.88);
+  --surface-card: rgba(255, 255, 255, 0.86);
+  --ink: #0F131A;
+  --ink-secondary: #263040;
+  --ink-muted: #4A5568;
+  --border: rgba(15, 19, 26, 0.11);
+  --border-strong: rgba(15, 19, 26, 0.24);
+  --accent: #D94E0A;
+  --accent-hover: #EA580C;
+  --accent-ink: #FFFFFF;
+  --accent-soft: rgba(217, 78, 10, 0.10);
+  --scrim-hero: radial-gradient(
+    ellipse 80% 72% at 24% 48%,
+    rgba(244, 245, 247, 0.90) 0%,
+    rgba(244, 245, 247, 0.52) 58%,
+    rgba(244, 245, 247, 0.06) 100%
+  );
+  --shadow-card: 0 20px 45px -24px rgba(15, 23, 42, 0.18);
+  --shadow-button: 0 10px 24px -10px rgba(217, 78, 10, 0.4);
+  color-scheme: light;
+}

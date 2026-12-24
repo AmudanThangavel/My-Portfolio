@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amudan Thangavel — Staff Engineer, Data Security</title>
+    <meta
+      name="description"
+      content="Portfolio of Amudan Thangavel, Staff Engineer in Data Security at Palo Alto Networks. Distributed security systems, architecture, open-source tooling, and published robotics research."
+    />
+    <meta name="author" content="Amudan Thangavel" />
+    <meta name="theme-color" content="#0A0D12" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Amudan Thangavel — Staff Engineer, Data Security" />
+    <meta
+      property="og:description"
+      content="Staff Engineer in Data Security at Palo Alto Networks. Designing resilient, large-scale security systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./images/amudan.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Typography: Archivo (display) + Space Grotesk (body) + JetBrains Mono (indices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Amudan Thangavel",
+        "jobTitle": "Staff Engineer, Data Security",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Palo Alto Networks"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "KPR Institute of Engineering and Technology"
+        },
+        "url": "https://amudan.in",
+        "email": "mailto:amudandthangavel@gmail.com",
+        "sameAs": [
+          "https://github.com/AmudanThangavel",
+          "https://www.linkedin.com/in/amudanthangavel"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before React hydrates -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('at-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0A0D12' : '#F4F5F7');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
