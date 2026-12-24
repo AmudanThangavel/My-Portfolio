@@ -181,9 +181,9 @@ export const SELECTED_WORK: WorkItem[] = [
     id: 'portfolio-3d',
     year: '2026',
     kind: 'Design Engineering · 3D Web',
-    title: 'Interactive Data-Lattice Portfolio',
+    title: 'Interactive Data-Security Portfolio',
     description:
-      'Adaptive dark/light engineering portfolio featuring a custom WebGL zero-trust lattice sculpture, scroll-choreographed camera movement, pointer parallax, and WCAG-aware Swiss typography compiled to static assets for free GitHub Pages hosting.',
+      'Adaptive dark/light engineering portfolio featuring a beveled 3D Data Security Shield framed by machined code brackets (< >), a floating policy.guard.ts terminal card, animated DLP inspection sweep, and WCAG-aware Swiss typography deployed for free on GitHub Pages.',
     stack: ['React', 'TypeScript', 'Three.js', 'Framer Motion', 'GitHub Pages'],
     href: 'https://github.com/AmudanThangavel/My-Portfolio',
     linkLabel: 'View Source',

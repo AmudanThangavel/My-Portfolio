@@ -89,7 +89,7 @@ export function Hero({ exploded, onToggleExploded, show3DControls }: HeroProps) 
                 aria-pressed={exploded}
               >
                 <Layers size={14} strokeWidth={1.8} aria-hidden="true" />
-                <span>{exploded ? 'Assemble Lattice' : 'Inspect Layers'}</span>
+                <span>{exploded ? 'Assemble Shield' : 'Inspect Security Layers'}</span>
               </button>
             </motion.div>
           )}
